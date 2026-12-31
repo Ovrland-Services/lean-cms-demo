@@ -40,7 +40,8 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.3"
+gem "ruby-vips" # image_processing 2 no longer pulls this in
 
 # The CMS we're demoing. Pinned to GitHub until we cut the v0.2.3 RubyGems release.
 gem "lean_cms", "~> 0.2"

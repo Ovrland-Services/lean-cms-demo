@@ -3,7 +3,3 @@
 
 ignore:
   - CVE-THAT-DOES-NOT-APPLY
-  # image_processing 1.x: only exploitable when image operation names come from user input; every variant here
-  # is fixed in view code. Temporary: the lean_cms gem pins image_processing ~> 1.2. Remove once lean_cms allows 2.x.
-  - GHSA-jm85-wxjw-3vv5
-  - GHSA-v99p-m5vm-fqqc
